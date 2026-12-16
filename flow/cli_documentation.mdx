@@ -18,7 +18,6 @@ $ [OPTIONS] COMMAND [ARGS]...
 * `--telemetry [off|crash|error|all]`: Enable telemetry  [default: off]
 * `-v, --verbose`: Increase verbosity (-v=info, -vv=debug)  [default: 0]
 * `--auth-mode [membership|server|organization]`: How to authenticate to the backend  [default: membership]
-* `--origin [CLI_STANDALONE|VCS_REMEDIATION|VCS_CHAT|VCS_GUARDRAILS|IDE_REMEDIATION|IDE_CHAT|SYMBIOTIC_CODE_USER|SYMBIOTIC_CODE_AGENT|PORTAL|AGENTIC_CLI_STANDALONE|IDE_DEEP_REMEDIATION|SATELLITE]`: [Optional] Where this invocation is running from (e.g. IDE_REMEDIATION, CLI_STANDALONE, VCS_REMEDIATION)  [default: CLI_STANDALONE]
 * `--install-completion`: Install completion for the current shell.
 * `--show-completion`: Show completion for the current shell, to copy it or customize the installation.
 * `--help`: Show this message and exit.
@@ -472,6 +471,7 @@ $ infra scan [OPTIONS] PATH
 * `--raw / --no-raw`: Show raw scanner JSON output  [default: no-raw]
 * `--skip-upload-results`: Skip uploading scan results to Symbiotic backend
 * `--origin [ide|ci|vcs_app|cli_standalone|symbiotic_code]`: Source triggering the scan  [default: cli_standalone]
+* `--exclude-pass-results`: Do not report passed checks (pass_results is left empty)  [env var: SYMBIOTIC_EXCLUDE_PASS_RESULTS]
 * `--help`: Show this message and exit.
 
 ### `infra version`
